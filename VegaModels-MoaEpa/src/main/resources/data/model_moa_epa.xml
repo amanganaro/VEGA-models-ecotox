@@ -4,7 +4,7 @@
         <Name>MOA fish toxicity classification (EPA T.E.S.T.)</Name>
         <Key>MOA_EPA</Key>
         <Summary>Classification model for MOA fish toxicity</Summary>
-        <Version>1.0.2</Version>
+        <Version>1.0.3</Version>
     </Version>
     
     <Vega>
