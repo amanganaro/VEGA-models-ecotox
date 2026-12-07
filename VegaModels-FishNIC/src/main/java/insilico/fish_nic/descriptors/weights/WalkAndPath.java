@@ -135,8 +135,10 @@ public class WalkAndPath extends DescriptorBlock {
         
         IAtomContainer m;
         try {
+            // Highly cyclic structures are rejected here: enumerating all their paths would not complete
+            mol.RejectIfTooCyclicForPaths();
             m = mol.GetStructure();
-        } catch (InvalidMoleculeException e) {
+        } catch (InvalidMoleculeException | GenericFailureException e) {
             SetAllValues(Descriptor.MISSING_VALUE);
             return;
         }
