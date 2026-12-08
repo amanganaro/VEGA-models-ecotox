@@ -12,56 +12,14 @@
     <artifactId>VegaModels-FatheadEPA</artifactId>
     <version>1.0.11</version>
 
-
     <name>Fathead Minnow LC50 96h (EPA)</name>
     <description>
         QSAR model for Fathead Minnow LC50 96h (from EPA T.E.S.T software)
     </description>
 
-    <dependencies>
-
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <version>1.18.44</version>
-            <scope>provided</scope>
-        </dependency>
-    </dependencies>
-
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.8.1</version>
-                <configuration>
-                    <source>11</source>
-                    <target>11</target>
-
-                </configuration>
-            </plugin>
-
-            <!--            <plugin>-->
-            <!--                <groupId>org.codehaus.mojo</groupId>-->
-            <!--                <artifactId>exec-maven-plugin</artifactId>-->
-            <!--                <version>3.0.0</version>-->
-            <!--                <executions>-->
-            <!--                    <execution>-->
-            <!--                        <phase>-->
-            <!--                            prepare-package-->
-            <!--                        </phase>-->
-            <!--                        <goals>-->
-            <!--                            <goal>java</goal>-->
-            <!--                        </goals>-->
-            <!--                    </execution>-->
-            <!--                </executions>-->
-            <!--                <configuration>-->
-            <!--                    <mainClass>mainScriptFatheadKNN</mainClass>-->
-            <!--                </configuration>-->
-            <!--            </plugin>-->
-        </plugins>
-    </build>
-
+    <properties>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.fathead_epa.ismFatheadEPA</model.name.arg>
+    </properties>
 
 </project>

@@ -17,14 +17,12 @@
         Quantitative model for acute toxicity (LC50) in fish.
     </description>
 
-    <dependencies>
+    <properties>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.fish_lc50.ismFishLC50</model.name.arg>
+    </properties>
 
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <version>1.18.44</version>
-            <scope>provided</scope>
-        </dependency>
+    <dependencies>
         <dependency>
             <groupId>InSilico</groupId>
             <artifactId>Core-Aux</artifactId>
@@ -32,40 +30,5 @@
             <scope>compile</scope>
         </dependency>
     </dependencies>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.8.1</version>
-                <configuration>
-                    <source>11</source>
-                    <target>11</target>
-
-                </configuration>
-            </plugin>
-
-            <!--            <plugin>-->
-            <!--                <groupId>org.codehaus.mojo</groupId>-->
-            <!--                <artifactId>exec-maven-plugin</artifactId>-->
-            <!--                <version>3.0.0</version>-->
-            <!--                <executions>-->
-            <!--                    <execution>-->
-            <!--                        <phase>-->
-            <!--                            prepare-package-->
-            <!--                        </phase>-->
-            <!--                        <goals>-->
-            <!--                            <goal>java</goal>-->
-            <!--                        </goals>-->
-            <!--                    </execution>-->
-            <!--                </executions>-->
-            <!--                <configuration>-->
-            <!--                    <mainClass>mainScriptAlgaeCombase</mainClass>-->
-            <!--                </configuration>-->
-            <!--            </plugin>-->
-        </plugins>
-    </build>
-
 
 </project>

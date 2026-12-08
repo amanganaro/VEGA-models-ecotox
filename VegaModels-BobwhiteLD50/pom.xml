@@ -16,15 +16,9 @@
         QSAR classification model for bobwhite acute (LD50) toxicity
     </description>
 
-    <build>
-
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-deploy-plugin</artifactId>
-            </plugin>
-        </plugins>
-
-    </build>
+    <properties>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.bobwhiteld50.ismBobwhiteLD50</model.name.arg>
+    </properties>
 
 </project>

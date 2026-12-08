@@ -17,6 +17,11 @@
         Verhaar classification from ToxTree 3.1.
     </description>
 
+    <properties>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.verhaar_toxtree.ismVerhaarToxtree</model.name.arg>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>InSilico</groupId>
@@ -24,17 +29,5 @@
             <version>1.0.1</version>
         </dependency>
     </dependencies>
-
-    <build>
-
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-deploy-plugin</artifactId>
-            </plugin>
-        </plugins>
-
-    </build>
-
 
 </project>
