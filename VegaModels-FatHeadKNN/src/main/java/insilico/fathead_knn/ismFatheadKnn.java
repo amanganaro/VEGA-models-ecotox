@@ -13,6 +13,7 @@ import insilico.core.knn.insilicoKnnQuantitative;
 import insilico.core.model.InsilicoModel;
 import insilico.core.model.InsilicoModelOutput;
 import insilico.core.model.trainingset.TrainingSet;
+import insilico.core.model.trainingset.TrainingSetBuilder;
 import insilico.core.tools.utils.ModelUtilities;
 //
 
@@ -234,14 +235,8 @@ public class ismFatheadKnn extends InsilicoModel {
     }
 
     @Override
-    public void ProcessTrainingSet() throws Exception {
-//        this.setSkipADandTSLoading(false);
-        TrainingSet TSK = new TrainingSet();
-        String TSPath = this.getInfo().getTrainingSetURL();
-        String[] buf = TSPath.split("/");
-        String DatName = buf[buf.length-1];
-        TSPath = TSPath.substring(0, TSPath.length()-3) + "txt";
-        TSK.Build(TSPath, this, true, false);
-        TSK.SerializeToFile(DatName);
+    protected TrainingSet BuildTrainingSet(String txtRes) throws Exception {
+        return TrainingSetBuilder.BuildForKNN(txtRes, this, this.KNN);
     }
+
 }
